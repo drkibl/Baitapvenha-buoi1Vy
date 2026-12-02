@@ -5,98 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CSS Cơ Bản - Lab 04 | Phan Ngọc Tường Vy</title>
   <link rel="stylesheet" href="style.css">
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: Helvetica, sans-serif;
-      background-color: #C7F9CC;
-      color: #333333;
-      line-height: 1.6;
-    }
-
-    /* Banner đầu trang */
-    header {
-      background-color: #57CC99;
-      color: #ffffff;
-      text-align: center;
-      padding: 28px 20px;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-    }
-
-    header h1 {
-      font-size: 28px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    header p {
-      font-size: 14px;
-      opacity: 0.95;
-    }
-
-    /* Khung nội dung chính */
-    .container {
-      max-width: 780px;
-      margin: 32px auto;
-      padding: 0 16px 40px;
-    }
-
-    /* Thẻ nội dung */
-    .card {
-      background-color: #ffffff;
-      border-radius: 8px;
-      padding: 24px 28px;
-      margin-bottom: 24px;
-      border: 3px solid #48889F;
-      box-shadow: 0 2px 10px rgba(228, 67, 146, 0.05);
-    }
-
-    .card h2 {
-      color: #38A3A5;
-      font-size: 19px;
-      margin-bottom: 14px;
-      font-weight: 700;
-    }
-
-    .card ul {
-      padding-left: 20px;
-    }
-
-    .card ul li {
-      margin-bottom: 6px;
-      font-size: 14.5px;
-    }
-
-    .card p {
-      font-size: 14.5px;
-      color: #444444;
-    }
-
-    /* Danh sách bài thực hành */
-    .exercise-list {
-      list-style: none;
-      padding-left: 0 !important;
-    }
-
-    .exercise-list li {
-      margin-bottom: 7px;
-      font-size: 14.5px;
-    }
-
-    .exercise-list a {
-      color: #2b59c3;
-      text-decoration: underline;
-    }
-
-    .exercise-list a:hover {
-      color: #38A3A5;
-    }
-  </style>
 </head>
 <body>
 
@@ -116,8 +24,8 @@
           <li><strong>Họ và tên sinh viên:</strong> Phan Ngọc Tường Vy</li>
           <li><strong>Mã số sinh viên:</strong> 33241026032</li>
           <li><strong>Lớp học phần:</strong> Phát triển ứng dụng Thương mại điện tử</li>
-          <li><strong>GitHub cá nhân:</strong> <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank">github.com/YOUR-GITHUB-USERNAME</a></li>
-          <li><strong>Repo cá nhân:</strong> <a href="https://github.com/YOUR-GITHUB-USERNAME/YOUR-REPO-NAME" target="_blank">github.com/YOUR-GITHUB-USERNAME/YOUR-REPO-NAME</a></li>
+          <li><strong>GitHub cá nhân:</strong> <a href="https://drkibl.github.io/Baitapvenha-buoi1Vy/" target="_blank">https://drkibl.github.io/Baitapvenha-buoi1Vy</a></li>
+          <li><strong>Repo cá nhân:</strong> <a href="https://github.com/drkibl/Baitapvenha-buoi1Vy.git" target="_blank">https://github.com/drkibl/Baitapvenha-buoi1Vy.git</a></li>
         </ul>
       </div>
     </section>
@@ -134,22 +42,59 @@ bằng kỹ thuật sprite; cũng như tùy chỉnh font chữ, kích thước v
 
     <section class="card">
       <h2>Danh sách bài thực hành (Exercise 4.1 – 4.13)</h2>
-      <ol class="exercise-list">
-        <li>1. <a href="Lab04/Exercise01/index.html">Exercise 4.1 – Adding Styles</a></li>
-        <li>2. <a href="Lab04/Exercise02/index.html">Exercise 4.2 – Embedded Style Sheets</a></li>
-        <li>3. <a href="Lab04/Exercise03/index.html">Exercise 4.3 – External Style Sheets</a></li>
-        <li>4. <a href="Lab04/Exercise04/index.html">Exercise 4.4 – Element, Class, and ID Selectors</a></li>
-        <li>5. <a href="Lab04/Exercise05/index.html">Exercise 4.5 – Attribute Selectors</a></li>
-        <li>6. <a href="Lab04/Exercise06/index.html">Exercise 4.6 – Pseudo Selectors and Lists</a></li>
-        <li>7. <a href="Lab04/Exercise07/index.html">Exercise 4.7 – Contextual Selectors</a></li>
-        <li>8. <a href="Lab04/Exercise08/index.html">Exercise 4.8 – CSS Cascade</a></li>
-        <li>9. <a href="Lab04/Exercise09/index.html">Exercise 4.9 – Borders, Margins, and Padding</a></li>
-        <li>10. <a href="Lab04/Exercise10/index.html">Exercise 4.10 – Background Style</a></li>
-        <li>11. <a href="Lab04/Exercise11/index.html">Exercise 4.11 – CSS Font Sizes</a></li>
-        <li>12. <a href="Lab04/Exercise12/index.html">Exercise 4.12 – CSS Fonts</a></li>
-        <li>13. <a href="Lab04/Exercise13/index.html">Exercise 4.13 – CSS Paragraphs</a></li>
-      </ol>
+      <div class="exercise-groups">
+        <section class="exercise-group">
+          <h3>4.1–4.3: Adding Styles &amp; Style Sheets</h3>
+          <ol class="exercise-list">
+            <li><span>4.1</span><a href="Lab 04 cơ bản/Ex 01/lab04-exercise01.html">Adding Styles</a></li>
+            <li><span>4.2</span><a href="Lab 04 cơ bản/Ex 02/lab04-excercise02.html">Embedded Style Sheets</a></li>
+            <li><span>4.3</span><a href="Lab 04 cơ bản/Ex 03/lab04-exercise03.html">External Style Sheets</a></li>
+          </ol>
+        </section>
+
+        <section class="exercise-group">
+          <h3>4.4–4.7: CSS Selectors</h3>
+          <ol class="exercise-list">
+            <li><span>4.4</span><a href="Lab 04 cơ bản/Ex 04/lab04-exercise04.html">Element, Class, and ID Selectors</a></li>
+            <li><span>4.5</span><a href="Lab 04 cơ bản/Ex 05/lab04-exercise05.html">Attribute Selectors</a></li>
+            <li><span>4.6</span><a href="Lab 04 cơ bản/Ex 06/lab04-exercise06.html">Pseudo Selectors and Lists</a></li>
+            <li><span>4.7</span><a href="Lab 04 cơ bản/Ex 07/lab04-exercise07.html">Contextual Selectors</a></li>
+          </ol>
+        </section>
+
+        <section class="exercise-group">
+          <h3>4.8–4.10: Cascade, Box Model &amp; Background</h3>
+          <ol class="exercise-list">
+            <li><span>4.8</span><a href="Lab 04 cơ bản/Ex 08/lab04-exercise08.html">CSS Cascade</a></li>
+            <li><span>4.9</span><a href="Lab 04 cơ bản/Ex 09/lab04-exercise09.html">Borders, Margins, and Padding</a></li>
+            <li><span>4.10</span><a href="Lab 04 cơ bản/Ex 10/lab04-exercise10.html">Background Style</a></li>
+          </ol>
+        </section>
+
+        <section class="exercise-group">
+          <h3>4.11–4.13: CSS Fonts &amp; Paragraphs</h3>
+          <ol class="exercise-list">
+            <li><span>4.11</span><a href="Lab 04 cơ bản/Ex 11/lab04-exercise11.html">CSS Font Sizes</a></li>
+            <li><span>4.12</span><a href="Lab 04 cơ bản/Ex 12/lab04-exercise12.html">CSS Fonts</a></li>
+            <li><span>4.13</span><a href="Lab 04 cơ bản/Ex 13/lab04-exercise13.html">CSS Paragraphs</a></li>
+          </ol>
+        </section>
+      </div>
     </section>
+
+      <section class="card">
+      <h2>Tự đánh giá</h2>
+      <p>
+        Qua Lab 04, mình nắm được cách dùng bộ chọn CSS (element, class, ID, attribute), 
+        box model (border, margin, padding, CSS reset), định dạng nền/sprite, cỡ chữ 
+        (px, rem, em, %), phông chữ và định dạng đoạn văn. Bài về box model, sprite và 
+        định dạng đoạn văn hữu ích nhất vì giúp căn chỉnh chuẩn xác, còn phần căn chỉnh 
+        chi tiết khi kết hợp nhiều bộ chọn và reset lại khá dễ nhầm lẫn. Trong thương mại 
+        điện tử, CSS giúp làm đẹp trang chủ và trang chi tiết sản phẩm, định dạng danh sách 
+        sản phẩm, menu điều hướng và trạng thái hover, làm nổi bật thẻ sản phẩm, nút mua hàng và khu vực đánh giá, đồng thời giữ màu nền, đường viền, khoảng cách và kiểu chữ nhất quán để tăng khả năng đọc và trải nghiệm mua sắm. Mình cần rèn thêm cách đặt tên class khoa học và tối ưu bố cục responsive cho nhiều màn hình.
+      </p>
+    </section>
+
   </main>
 </body>
 </html>
