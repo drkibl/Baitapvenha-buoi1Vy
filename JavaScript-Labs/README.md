@@ -30,7 +30,7 @@ Repository nộp bài thực hành môn **Phát triển Web** (JavaScript), gồ
 ```
 JavaScript-Labs/
 ├── README.md
-├── index.html                  # Trang chủ liên kết đến các bài Lab (nếu có)
+├── index.html                  # Trang chủ liên kết đến các bài Lab 
 │
 ├── lab08/                      # Lab 8: JavaScript Language Foundations
 │   ├── css/
@@ -78,8 +78,6 @@ JavaScript-Labs/
     ├── lab10-walkthrough09.html    # Bài 10.9
     └── lab10-walkthrough10.html    # Bài 10.10
 ```
-
-> **Ghi chú:** Cấu trúc trên là mẫu theo đề bài. Hãy chỉnh lại cho khớp với tên file/thư mục thực tế trong repository của bạn.
 
 ---
 
