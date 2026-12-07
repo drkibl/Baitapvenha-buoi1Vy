@@ -139,13 +139,12 @@ JavaScript-Labs/
 | Lab 9 | `https://<username>.github.io/JavaScript-Labs/lab09/` |
 | Lab 10 | `https://<username>.github.io/JavaScript-Labs/lab10/` |
 
-> Thay `<username>` bằng tên tài khoản GitHub của bạn.
 
 ---
 
 ## 6. Hướng dẫn truy cập các bài thực hành
 
-### Cách 1: Xem trực tiếp trên GitHub Pages (khuyên dùng)
+### Cách xem trực tiếp trên GitHub Pages (khuyên dùng)
 
 1. Mở đường dẫn trang chủ: `https://<username>.github.io/JavaScript-Labs/`.
 2. Chọn Lab cần xem (Lab 8, Lab 9 hoặc Lab 10).
@@ -154,11 +153,3 @@ JavaScript-Labs/
    - Bài 10.7: `https://<username>.github.io/JavaScript-Labs/lab10/lab10-walkthrough07.html`
 4. Nhấn **F12** để mở Developer Tools, chọn tab **Console** để xem kết quả `console.log`, cảnh báo và lỗi (đặc biệt ở Lab 8 bài 8.5).
 
-### Cách 2: Chạy trên máy cục bộ
-
-1. Clone repository:
-   ```bash
-   git clone https://github.com/<username>/JavaScript-Labs.git
-   ```
-2. Mở thư mục `JavaScript-Labs`, vào Lab cần xem.
-3. Nhấp đúp file HTML để mở bằng trình duyệt (hoặc dùng extension *Live Server* của VS Code).
