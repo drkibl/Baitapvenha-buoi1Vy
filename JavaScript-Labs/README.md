@@ -133,11 +133,11 @@ JavaScript-Labs/
 
 | Nội dung | Đường dẫn |
 |---|---|
-| Repository | `https://github.com/<username>/JavaScript-Labs` |
-| Trang chủ GitHub Pages | `https://<username>.github.io/JavaScript-Labs/` |
-| Lab 8 | `[https://<username>.github.io/JavaScript-Labs/lab08/](https://github.com/drkibl/Baitapvenha-buoi1Vy/tree/main/JavaScript-Labs/Lab08)` |
-| Lab 9 | `[https://<username>.github.io/JavaScript-Labs/lab09/](https://github.com/drkibl/Baitapvenha-buoi1Vy/tree/main/JavaScript-Labs/Lab09)` |
-| Lab 10 | `[https://<username>.github.io/JavaScript-Labs/lab10/](https://github.com/drkibl/Baitapvenha-buoi1Vy/tree/main/JavaScript-Labs/Lab10)` |
+| Repository | `https://github.com/drkibl/Baitapvenha-buoi1Vy.git` |
+| Trang chủ GitHub Pages | `https://drkibl.github.io/Baitapvenha-buoi1Vy/` |
+| Lab 8 | `https://<username>.github.io/JavaScript-Labs/lab08/](https://github.com/drkibl/Baitapvenha-buoi1Vy/tree/main/JavaScript-Labs/Lab08)` |
+| Lab 9 | `https://<username>.github.io/JavaScript-Labs/lab09/](https://github.com/drkibl/Baitapvenha-buoi1Vy/tree/main/JavaScript-Labs/Lab09)` |
+| Lab 10 | `https://<username>.github.io/JavaScript-Labs/lab10/](https://github.com/drkibl/Baitapvenha-buoi1Vy/tree/main/JavaScript-Labs/Lab10)` |
 
 
 ---
