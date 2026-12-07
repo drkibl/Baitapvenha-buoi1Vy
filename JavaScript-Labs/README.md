@@ -135,21 +135,11 @@ JavaScript-Labs/
 |---|---|
 | Repository | `https://github.com/<username>/JavaScript-Labs` |
 | Trang chủ GitHub Pages | `https://<username>.github.io/JavaScript-Labs/` |
-| Lab 8 | `https://<username>.github.io/JavaScript-Labs/lab08/` |
-| Lab 9 | `https://<username>.github.io/JavaScript-Labs/lab09/` |
-| Lab 10 | `https://<username>.github.io/JavaScript-Labs/lab10/` |
+| Lab 8 | `[https://<username>.github.io/JavaScript-Labs/lab08/](https://github.com/drkibl/Baitapvenha-buoi1Vy/tree/main/JavaScript-Labs/Lab08)` |
+| Lab 9 | `[https://<username>.github.io/JavaScript-Labs/lab09/](https://github.com/drkibl/Baitapvenha-buoi1Vy/tree/main/JavaScript-Labs/Lab09)` |
+| Lab 10 | `[https://<username>.github.io/JavaScript-Labs/lab10/](https://github.com/drkibl/Baitapvenha-buoi1Vy/tree/main/JavaScript-Labs/Lab10)` |
 
 
 ---
 
-## 6. Hướng dẫn truy cập các bài thực hành
-
-### Cách xem trực tiếp trên GitHub Pages (khuyên dùng)
-
-1. Mở đường dẫn trang chủ: `https://<username>.github.io/JavaScript-Labs/`.
-2. Chọn Lab cần xem (Lab 8, Lab 9 hoặc Lab 10).
-3. Mở từng file HTML tương ứng với bài thực hành. Ví dụ:
-   - Bài 9.4: `https://<username>.github.io/JavaScript-Labs/lab09/lab09-walkthrough04.html`
-   - Bài 10.7: `https://<username>.github.io/JavaScript-Labs/lab10/lab10-walkthrough07.html`
-4. Nhấn **F12** để mở Developer Tools, chọn tab **Console** để xem kết quả `console.log`, cảnh báo và lỗi (đặc biệt ở Lab 8 bài 8.5).
 
