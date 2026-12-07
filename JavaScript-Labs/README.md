@@ -8,12 +8,11 @@ Repository nộp bài thực hành môn **Phát triển Web** (JavaScript), gồ
 
 | Mục | Nội dung |
 |---|---|
-| Họ và tên | `<Họ và tên của bạn>` |
-| Mã số sinh viên | `<MSSV>` |
-| Lớp | `<Tên lớp>` |
-| Môn học | `<Tên môn học>` |
-| Giảng viên | `<Tên giảng viên>` |
-| Email | `<Email sinh viên>` |
+| Họ và tên | `Phan Ngọc Tường Vy` |
+| Mã số sinh viên | `33241026032` |
+| Lớp | `Thương mại điện tử` |
+| Môn học | `Phát triển ứng dụng Thương mại điện tử` |
+| Email | `ngocviphan.23@gmail.com` |
 | GitHub | `https://github.com/<username>` |
 
 ---
