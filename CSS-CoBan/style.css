@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #eefcf3 0%, #dff7ea 100%);
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+header {
+  padding: 34px 20px;
+  background: linear-gradient(120deg, #167d69, #38a3a5);
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(22, 125, 105, 0.16);
+}
+
+header h1 {
+  margin-bottom: 8px;
+  font-size: clamp(26px, 4vw, 38px);
+  letter-spacing: -0.5px;
+}
+
+header p {
+  font-size: 15px;
+  opacity: 0.92;
+}
+
+.container {
+  max-width: 980px;
+  margin: 36px auto;
+  padding: 0 20px 48px;
+}
+
+.card {
+  margin-bottom: 22px;
+  padding: 28px;
+  background-color: #ffffff;
+  border: 1px solid #dfeee6;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(31, 91, 69, 0.08);
+}
+
+.card h2 {
+  margin-bottom: 18px;
+  color: #167d69;
+  font-size: 21px;
+}
+
+.card p,
+.card li {
+  color: #444444;
+  font-size: 15px;
+}
+
+.profile-box ul {
+  list-style: none;
+}
+
+.profile-box li {
+  margin-bottom: 8px;
+}
+
+.profile-box a {
+  color: #167d69;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.exercise-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.exercise-group {
+  min-height: 220px;
+  padding: 20px;
+  background: #f7fcf9;
+  border: 1px solid #dcefe5;
+  border-radius: 14px;
+}
+
+.exercise-group h3 {
+  min-height: 48px;
+  margin-bottom: 12px;
+  color: #167d69;
+  font-size: 16px;
+}
+
+.exercise-list {
+  list-style: none;
+}
+
+.exercise-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.exercise-list li span {
+  min-width: 42px;
+  padding: 4px 6px;
+  border-radius: 8px;
+  background: #dff3e8;
+  color: #167d69;
+  font-size: 12px;
+  font-weight: 800;
+  text-align: center;
+}
+
+.exercise-list a {
+  color: #2d4f43;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.exercise-list a:hover,
+.profile-box a:hover {
+  color: #d97706;
+}
+
+@media (max-width: 700px) {
+  .container {
+    margin-top: 20px;
+    padding-inline: 12px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .exercise-groups {
+    grid-template-columns: 1fr;
+  }
+
+  .exercise-group h3 {
+    min-height: auto;
+  }
+}
